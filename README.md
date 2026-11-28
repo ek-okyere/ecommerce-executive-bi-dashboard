@@ -4,7 +4,7 @@
 
 We developed an interactive Power BI report to help management monitor sales, profitability, customer behaviour, product performance, order health, and future sales trends.
 
-![Executive overview](dashboards/01-executive-overview.png)
+![Executive overview](01-executive-overview.png)
 
 ## Business challenge
 
@@ -26,7 +26,7 @@ The data was sourced from Google BigQuery and prepared using Power Query. We ass
 
 The analytical model uses a star schema with `order_items` as the central fact table and four dimensions: `users`, `products`, `distribution_centers`, and `dim_date`. Relationships are active, one-to-many, and single-directional from dimension to fact. A disconnected KPI selector supports dynamic reporting.
 
-![Conceptual star schema](data-model/star-schema.png)
+![Conceptual star schema](star-schema.png)
 
 The project used eight calculated columns, two calculated tables, and more than 30 business measures. [Selected DAX measures](dax/selected-measures.md) demonstrate profitability, order health, and time intelligence.
 
@@ -42,21 +42,21 @@ The project used eight calculated columns, two calculated tables, and more than 
 
 ### Product and profitability
 
-![Product and profitability](dashboards/02-product-profitability.png)
+![Product and profitability](02-product-profitability.png)
 
 ### Customer and geography
 
-![Customer and geography](dashboards/03-customer-geography.png)
+![Customer and geography](03-customer-geography.png)
 
 ### Operations and order health
 
-![Operations and order health](dashboards/04-operations-order-health.png)
+![Operations and order health](04-operations-order-health.png)
 
-The operations page includes a bookmark-controlled [aggregated table view](dashboards/05-operations-table-view.png).
+The operations page includes a bookmark-controlled [aggregated table view](05-operations-table-view.png).
 
 ### Outlook and management action
 
-![Outlook and management action](dashboards/06-outlook-management-action.png)
+![Outlook and management action](06-outlook-management-action.png)
 
 ## Key findings
 
